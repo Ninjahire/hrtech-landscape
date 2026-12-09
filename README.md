@@ -76,6 +76,7 @@ Tools for finding and identifying candidates across the web.
 **AI Sourcing Platforms**
 - [pin.com](https://pin.com) — 850M+ profile database
 - [Juicebox](https://juicebox.ai) — People search engine
+- [Graviola](https://graviola.dev/product) — People and candidate search with available contact details, accessible through MCP and REST API
 - [Seekout](https://seekout.com) — Diverse talent sourcing
 - [Findem](https://findem.ai) — Attribute-based sourcing
 - [HireEZ](https://hireez.com) — Outbound recruiting platform
